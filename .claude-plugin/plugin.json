@@ -1,8 +1,8 @@
 {
   "name": "dealcode-ai-workspace",
   "displayName": "dealcode AI Workspace",
-  "version": "1.0.0",
-  "description": "Connect Claude to your dealcode AI Workspace across sales, marketing, recruiting, and operations: shared CRM, tasks, meetings, campaigns, funnels, newsletters, social calendar, and unified inbox.",
+  "version": "1.0.1",
+  "description": "Connect Claude to your dealcode AI Workspace across sales, marketing, recruiting, and operations: shared CRM, tasks, meetings, campaigns, funnels, newsletters, social calendar, and unified inbox. B2B contact lookups query public corporate sources and enrichment gateways at user instruction under GDPR Art. 6(1)(f)/Art. 28; campaigns enforce unsubscribe links and global opt-out at https://www.dealcode.ai/en/opt-out or privacy@dealcode.ai.",
   "author": {
     "name": "dealcode AI Workspace",
     "url": "https://www.dealcode.ai"
